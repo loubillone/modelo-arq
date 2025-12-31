@@ -1,9 +1,473 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Arquitecto - Portfolio Profesional</title>
   </head>
-  <body></body>
+  <body>
+    <!-- Navegación -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          <i class="fas fa-drafting-compass me-2"></i>Arquitecto
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre-mi">Sobre Mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proyectos">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Sección -->
+      <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="row align-items-center min-vh-100">
+            <div class="col-lg-6 text-white">
+              <h1 class="display-3 fw-bold mb-4 animate-fade-in">
+                Diseñando Espacios<br />que Inspiran
+              </h1>
+              <p class="lead mb-4 animate-fade-in-delay">
+                Arquitectura moderna con un enfoque sostenible y funcional.
+                Transformo ideas en espacios habitables que combinan estética,
+                funcionalidad y bienestar.
+              </p>
+              <div
+                class="animate-fade-in-delay-2 d-flex flex-column flex-md-row gap-2 gap-md-3"
+              >
+                <a href="#proyectos" class="btn btn-primary btn-lg">
+                  Ver Proyectos
+                </a>
+                <a href="#contacto" class="btn btn-outline-light btn-lg">
+                  Contactar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </section>
+
+      <!-- Sobre Mí -->
+      <section id="sobre-mi" class="py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop"
+                alt="Arquitecto"
+                class="img-fluid rounded shadow-lg"
+              />
+            </div>
+            <div class="col-lg-6">
+              <h2 class="section-title mb-4">Sobre Mí</h2>
+              <p class="lead text-muted mb-4">
+                Con más de 15 años de experiencia en arquitectura y diseño, me
+                especializo en crear espacios que equilibran la estética
+                contemporánea con la funcionalidad práctica.
+              </p>
+              <p class="mb-4">
+                Mi enfoque se centra en la sostenibilidad, la innovación
+                tecnológica y el diseño centrado en las personas. Cada proyecto
+                es una oportunidad para crear algo único que mejore la calidad
+                de vida de quienes lo habitan.
+              </p>
+              <div class="row g-3 mb-4">
+                <div class="col-6">
+                  <div class="stat-box text-center p-3">
+                    <h3 class="fw-bold text-accent">150+</h3>
+                    <p class="mb-0 text-muted">Proyectos</p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-box text-center p-3">
+                    <h3 class="fw-bold text-accent">15+</h3>
+                    <p class="mb-0 text-muted">Años Experiencia</p>
+                  </div>
+                </div>
+              </div>
+              <a href="#contacto" class="btn btn-primary">Contactame</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <section id="proyectos" class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <p class="text-muted">
+              Una selección de mis trabajos más recientes
+            </p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="project-card">
+                <div class="project-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop"
+                    alt="Proyecto 1"
+                    class="img-fluid"
+                  />
+                  <div class="project-overlay">
+                    <h4 class="text-white mb-3">Casa Moderna Minimalista</h4>
+                    <p class="text-white-50 mb-3">
+                      Diseño residencial con enfoque en espacios abiertos y
+                      iluminación natural.
+                    </p>
+                    <a href="#" class="btn btn-light btn-sm">Ver Detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="project-card">
+                <div class="project-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop"
+                    alt="Proyecto 2"
+                    class="img-fluid"
+                  />
+                  <div class="project-overlay">
+                    <h4 class="text-white mb-3">Complejo Residencial</h4>
+                    <p class="text-white-50 mb-3">
+                      Desarrollo urbano sostenible con áreas verdes y espacios
+                      comunes.
+                    </p>
+                    <a href="#" class="btn btn-light btn-sm">Ver Detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="project-card">
+                <div class="project-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop"
+                    alt="Proyecto 3"
+                    class="img-fluid"
+                  />
+                  <div class="project-overlay">
+                    <h4 class="text-white mb-3">Oficinas Corporativas</h4>
+                    <p class="text-white-50 mb-3">
+                      Espacios de trabajo modernos que fomentan la colaboración
+                      y productividad.
+                    </p>
+                    <a href="#" class="btn btn-light btn-sm">Ver Detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="project-card">
+                <div class="project-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop"
+                    alt="Proyecto 4"
+                    class="img-fluid"
+                  />
+                  <div class="project-overlay">
+                    <h4 class="text-white mb-3">Centro Cultural</h4>
+                    <p class="text-white-50 mb-3">
+                      Arquitectura cultural que integra tradición y modernidad.
+                    </p>
+                    <a href="#" class="btn btn-light btn-sm">Ver Detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="project-card">
+                <div class="project-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop"
+                    alt="Proyecto 5"
+                    class="img-fluid"
+                  />
+                  <div class="project-overlay">
+                    <h4 class="text-white mb-3">Villa Contemporánea</h4>
+                    <p class="text-white-50 mb-3">
+                      Residencia de lujo con vistas panorámicas y diseño
+                      sustentable.
+                    </p>
+                    <a href="#" class="btn btn-light btn-sm">Ver Detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="project-card">
+                <div class="project-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&h=400&fit=crop"
+                    alt="Proyecto 6"
+                    class="img-fluid"
+                  />
+                  <div class="project-overlay">
+                    <h4 class="text-white mb-3">Hotel Boutique</h4>
+                    <p class="text-white-50 mb-3">
+                      Diseño hotelero que combina elegancia y experiencia única.
+                    </p>
+                    <a href="#" class="btn btn-light btn-sm">Ver Detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servicios -->
+      <section id="servicios" class="py-5">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Servicios</h2>
+            <p class="text-muted">
+              Soluciones integrales en arquitectura y diseño
+            </p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="service-card text-center p-4 h-100">
+                <div class="service-icon mb-3">
+                  <i class="fas fa-home fa-3x text-primary"></i>
+                </div>
+                <h4 class="mb-3">Diseño Residencial</h4>
+                <p class="text-muted">
+                  Casas y viviendas personalizadas que reflejan tu estilo de
+                  vida y necesidades.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="service-card text-center p-4 h-100">
+                <div class="service-icon mb-3">
+                  <i class="fas fa-building fa-3x text-primary"></i>
+                </div>
+                <h4 class="mb-3">Arquitectura Comercial</h4>
+                <p class="text-muted">
+                  Espacios comerciales y oficinas diseñados para optimizar la
+                  productividad y experiencia del cliente.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="service-card text-center p-4 h-100">
+                <div class="service-icon mb-3">
+                  <i class="fas fa-drafting-compass fa-3x text-primary"></i>
+                </div>
+                <h4 class="mb-3">Planos y Proyectos</h4>
+                <p class="text-muted">
+                  Documentación técnica completa, planos arquitectónicos y
+                  gestión de permisos.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="service-card text-center p-4 h-100">
+                <div class="service-icon mb-3">
+                  <i class="fas fa-leaf fa-3x text-primary"></i>
+                </div>
+                <h4 class="mb-3">Arquitectura Sostenible</h4>
+                <p class="text-muted">
+                  Diseños ecológicos que minimizan el impacto ambiental y
+                  optimizan el uso de recursos.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="service-card text-center p-4 h-100">
+                <div class="service-icon mb-3">
+                  <i class="fas fa-tools fa-3x text-primary"></i>
+                </div>
+                <h4 class="mb-3">Supervisión de Obra</h4>
+                <p class="text-muted">
+                  Acompañamiento durante la construcción para asegurar la
+                  calidad y fidelidad al diseño.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="service-card text-center p-4 h-100">
+                <div class="service-icon mb-3">
+                  <i class="fas fa-palette fa-3x text-primary"></i>
+                </div>
+                <h4 class="mb-3">Interiorismo</h4>
+                <p class="text-muted">
+                  Diseño de interiores que complementa la arquitectura creando
+                  ambientes armoniosos.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Contacto</h2>
+            <p class="text-muted">Hablemos sobre tu próximo proyecto</p>
+          </div>
+          <div class="row">
+            <div class="col-lg-8 mx-auto">
+              <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+                  <form id="contactForm">
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="nombre"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label for="email" class="form-label">Email</label>
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="email"
+                          required
+                        />
+                      </div>
+                      <div class="col-12">
+                        <label for="asunto" class="form-label">Asunto</label>
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="asunto"
+                          required
+                        />
+                      </div>
+                      <div class="col-12">
+                        <label for="mensaje" class="form-label">Mensaje</label>
+                        <textarea
+                          class="form-control"
+                          id="mensaje"
+                          rows="5"
+                          required
+                        ></textarea>
+                      </div>
+                      <div class="col-12">
+                        <button
+                          type="submit"
+                          class="btn btn-primary btn-lg w-100"
+                        >
+                          Enviar Mensaje
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+              <div class="row g-4 mt-4">
+                <div class="col-md-4 text-center">
+                  <div class="contact-info">
+                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                    <h5>Email</h5>
+                    <p class="text-muted mb-0">contacto@arquitecto.com</p>
+                  </div>
+                </div>
+                <div class="col-md-4 text-center">
+                  <div class="contact-info">
+                    <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                    <h5>Teléfono</h5>
+                    <p class="text-muted mb-0">+54 123 456 789</p>
+                  </div>
+                </div>
+                <div class="col-md-4 text-center">
+                  <div class="contact-info">
+                    <i
+                      class="fas fa-map-marker-alt fa-2x text-primary mb-3"
+                    ></i>
+                    <h5>Ubicación</h5>
+                    <p class="text-muted mb-0">Buenos Aires, Argentina</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-white py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="mb-0">
+              &copy; 2025 Arquitecto. Todos los derechos reservados.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-white me-3">
+              <i class="fab fa-linkedin fa-lg"></i>
+            </a>
+            <a href="#" class="text-white me-3">
+              <i class="fab fa-instagram fa-lg"></i>
+            </a>
+            <a href="#" class="text-white">
+              <i class="fab fa-facebook fa-lg"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>
